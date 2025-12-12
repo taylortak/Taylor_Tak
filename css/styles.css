@@ -1,0 +1,129 @@
+body {
+    font-family: 'Karla';
+}
+
+#title {
+    background-color: #374375;
+    color:#fffcf5;
+}
+
+.container-fluid {
+    padding: 3% 12%;
+}
+
+h1 {
+    font-family: 'Elsie';
+    font-weight: bold;
+    font-size: 2.5rem;
+    line-height: 1.5;
+    color: #fffcf5;
+}
+
+h2 {
+    color: #374375;
+    font-family: 'Karla';
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#title h3 {
+    color: #fffcf5;
+}
+
+h3 {
+    font-family: 'Karla';
+    font-weight: bold;
+    color: #374375;
+}
+
+p {
+    color: #374375;
+}
+
+a {
+  color: #979cd9; 
+}
+
+.navbar {
+    padding: 0 0 4.5rem;
+}
+
+.navbar-brand {
+    font-family: 'Karla';
+    font-size: 2.0rem;
+    font-weight: bold;
+}
+
+.navbar-item {
+    padding: 0 18px;
+}
+
+.nav-link {
+    font-family: "Karla", sans-serif;
+    font-size: 1.2rem;
+}
+
+#work {
+    text-align: center;
+}
+
+#resume {
+    max-width: 700px;   
+    margin: 0 auto;    
+    padding: 0 20px;   
+    text-align: center;
+}
+
+#footer {
+    padding: 7% 15%;
+    text-align: center;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.work-card {
+  text-align: center;
+}
+
+.project-image {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+}
+
+.resume-image {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 5px;
+  display: block;        
+  margin: 0 auto;      
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 80px;  
+  padding: 20px 0;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+#work,
+#about,
+#resume {
+  padding: 50px 0; 
+}
+
+@media (max-width: 1028px){
+    #title {
+        text-align: center;
+    }
+}
